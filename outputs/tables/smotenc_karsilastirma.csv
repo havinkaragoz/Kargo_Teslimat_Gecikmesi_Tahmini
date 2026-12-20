@@ -1,0 +1,5 @@
+Model,Küme,Eşik,F1,Balanced Accuracy,Precision,Recall,PR-AUC,PR-AUC (rastgele),ROC-AUC
+"Ana model (class_weight, SMOTENC yok)",Doğrulama,0.5532,0.215,0.6261,0.1498,0.381,0.1373,0.0562,0.6943
+"Ana model (class_weight, SMOTENC yok)",Test,0.5532,0.1038,0.5441,0.0757,0.1652,0.0696,0.0368,0.6562
+SMOTENC (seçilen ayar),Doğrulama,0.4815,0.2143,0.6133,0.1583,0.3316,0.1246,0.0562,0.6817
+SMOTENC (seçilen ayar),Test,0.4815,0.0919,0.5319,0.0731,0.1235,0.0641,0.0368,0.6395

@@ -28,7 +28,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-TensorFlow yalnızca `04_ek_deneyler` için gereklidir; 01–03 onsuz çalışır. Disk alanı azsa `requirements.txt` dosyasındaki `tensorflow` satırını kaldırabilirsiniz.
+TensorFlow yalnızca `04_ek_deneyler` için, imbalanced-learn yalnızca `07_smotenc` için gereklidir; 01–03 onlarsız çalışır. Disk alanı azsa `requirements.txt` dosyasındaki `tensorflow` satırını kaldırabilirsiniz.
 
 ## Çalıştırma sırası
 
@@ -42,6 +42,7 @@ Not defterleri `notebooks/` klasöründen, sırayla çalıştırılır:
 | 4 | `04_ek_deneyler.ipynb` | Rastgele vs kronolojik bölme, ablasyon, 1D CNN + MLP, soft voting, bootstrap | `ek_*.csv`, `11–12*.png` |
 | 5 | `05_iyilestirme_denemesi.ipynb` | **Test sonrası** deneme: `ay`'sız model, satıcı geçmişi ve platform yoğunluğu özellikleri (seçim doğrulamada; ana sonuç değildir) | `iyilestirme_denemesi.csv`, `13*.png` |
 | 6 | `06_kayan_pencere_ve_bolge_guven.ipynb` | Ana modelin altı ardışık dönemde istikrarı (kayan pencere) ve bölge sonuçlarına bootstrap güven aralıkları | `kayan_pencere*.csv`, `bolge_guven_araliklari.csv`, `14–15*.png` |
+| 7 | `07_smotenc.ipynb` | **Test sonrası** ek deney: SMOTENC ile yapay örnekleme (yalnızca eğitimde), `class_weight` ile karşılaştırma | `smotenc_*.csv`, `16*.png` |
 
 **Arayüz (isteğe bağlı, sunum için):** 01 ve 03 çalıştırıldıktan sonra proje klasöründe:
 ```bash
@@ -51,7 +52,7 @@ streamlit run app.py
 ## Tekrar üretilebilirlik
 
 - Bütün rastgele işlemlerde `random_state=42` (TensorFlow için `tf.keras.utils.set_random_seed(42)`). CNN/MLP sonuçları farklı donanımlarda (özellikle GPU'da) küçük farklarla değişebilir.
-- Geliştirme ortamı: Python 3.13, Linux. Kullanılan sürümler: pandas 3.0.5, numpy 2.5.3, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2, seaborn 0.13.2, pyarrow 26.0.1, joblib 1.6.0, tensorflow-cpu 2.22.0, streamlit 1.68.0.
+- Geliştirme ortamı: Python 3.13, Linux. Kullanılan sürümler: pandas 3.0.5, numpy 2.5.3, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2, seaborn 0.13.2, pyarrow 26.0.1, joblib 1.6.0, tensorflow-cpu 2.22.0, imbalanced-learn 0.14.2, streamlit 1.68.0.
 - Dönem ve bölme sınırları, özellik listeleri ve bölgeler tek bir yerde tanımlıdır: `src/ayarlar.py`.
 
 ## Sızıntı önlemleri (özet)
@@ -68,7 +69,7 @@ Kargo_Teslimat_Gecikmesi_Tahmini/
 ├── data/
 │   ├── raw/                 ← indirilen CSV'ler (zip'e konmaz)
 │   └── processed/           ← temiz sipariş tablosu (zip'e konmaz)
-├── notebooks/               ← 01–06 not defterleri
+├── notebooks/               ← 01–07 not defterleri
 ├── src/
 │   ├── ayarlar.py           ← sabitler, sütun listeleri, tarih sınırları
 │   ├── veri.py              ← okuma, filtreleme, hedef

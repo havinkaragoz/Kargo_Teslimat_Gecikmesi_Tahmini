@@ -9,5 +9,7 @@ jupyter
 pyarrow
 joblib
 streamlit>=1.45
+# Sadece 07_smotenc (SMOTENC deneyi) için
+imbalanced-learn>=0.12
 # Sadece 04_ek_deneyler (CNN/MLP) için; 01–03 bu satır olmadan çalışır
 tensorflow>=2.15
