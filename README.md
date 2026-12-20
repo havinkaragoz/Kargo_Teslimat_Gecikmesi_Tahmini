@@ -40,6 +40,7 @@ Not defterleri `notebooks/` klasöründen, sırayla çalıştırılır:
 | 2 | `02_eda.ipynb` | 7 grafik ve ki-kare testi (eğitim kümesinde) | `outputs/figures/01–07*.png` |
 | 3 | `03_modelleme.ipynb` | Baseline'lar, 3 model, doğrulamada seçim, tek test, özellik önemi, bölge analizi, hata analizi | `model_karsilastirma.csv`, `models/en_iyi_model.joblib`, `08–10*.png` |
 | 4 | `04_ek_deneyler.ipynb` | Rastgele vs kronolojik bölme, ablasyon, 1D CNN + MLP, soft voting, bootstrap | `ek_*.csv`, `11–12*.png` |
+| 5 | `05_iyilestirme_denemesi.ipynb` | **Test sonrası** deneme: `ay`'sız model, satıcı geçmişi ve platform yoğunluğu özellikleri (seçim doğrulamada; ana sonuç değildir) | `iyilestirme_denemesi.csv`, `13*.png` |
 
 **Arayüz (isteğe bağlı, sunum için):** 01 ve 03 çalıştırıldıktan sonra proje klasöründe:
 ```bash
@@ -66,12 +67,13 @@ Kargo_Teslimat_Gecikmesi_Tahmini/
 ├── data/
 │   ├── raw/                 ← indirilen CSV'ler (zip'e konmaz)
 │   └── processed/           ← temiz sipariş tablosu (zip'e konmaz)
-├── notebooks/               ← 01–04 not defterleri
+├── notebooks/               ← 01–05 not defterleri
 ├── src/
 │   ├── ayarlar.py           ← sabitler, sütun listeleri, tarih sınırları
 │   ├── veri.py              ← okuma, filtreleme, hedef
 │   ├── ozellikler.py        ← birleştirme, özellikler, Haversine, bölge
 │   ├── model.py             ← bölme, ön işleme, modeller, eşik, seçim
+│   ├── gecmis.py            ← satıcı geçmişi ve yoğunluk özellikleri (05 için)
 │   └── degerlendir.py       ← metrikler, bölge analizi, bootstrap
 ├── models/                  ← seçilen en iyi Pipeline ve eşik
 ├── outputs/
