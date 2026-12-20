@@ -1,0 +1,5 @@
+Model,Küme,F1,Balanced Accuracy,Precision,Recall,PR-AUC,PR-AUC (rastgele),ROC-AUC
+"LogisticRegression (tüm özellikler, asıl)",Doğrulama,0.215,0.6261,0.1498,0.381,0.1373,0.0562,0.6943
+"LogisticRegression (tüm özellikler, asıl)",Test,0.1038,0.5441,0.0757,0.1652,0.0696,0.0368,0.6562
+LogisticRegression (ay olmadan),Doğrulama,0.2509,0.6385,0.1894,0.3717,0.1566,0.0562,0.7514
+LogisticRegression (ay olmadan),Test,0.0977,0.5585,0.0581,0.3065,0.0673,0.0368,0.6432

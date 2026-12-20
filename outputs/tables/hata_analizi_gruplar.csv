@@ -1,0 +1,5 @@
+durum,Sipariş,Mesafe_medyan_km,Tahmini_sure_medyan,Farkli_eyalet_orani,Nordeste_orani,Ortalama_olasilik,Gecikme_gun_medyan
+Doğru negatif,16254,375.049,20.0,0.571,0.067,0.273,-13.0
+Doğru pozitif,111,809.581,15.0,0.919,0.306,0.659,5.0
+Yanlış negatif,561,97.412,8.0,0.303,0.078,0.332,4.0
+Yanlış pozitif,1355,820.359,17.0,0.974,0.337,0.635,-8.0

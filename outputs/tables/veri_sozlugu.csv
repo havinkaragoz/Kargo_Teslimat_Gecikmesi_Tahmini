@@ -1,0 +1,31 @@
+Sütun,Anlamı,Tür,Kaynak / üretim,Modelde mi
+order_id,Sipariş kimliği,metin,orders,Hayır (kimlik)
+customer_id,Müşteri kimliği (siparişe özgü),metin,orders,Hayır (kimlik)
+seller_id,Satıcı kimliği,metin,order_items,Hayır (kimlik)
+order_purchase_timestamp,Sipariş zamanı,tarih-saat,orders,Hayır (sadece bölme için)
+order_estimated_delivery_date,Platformun verdiği tahmini teslim günü,tarih,orders,Hayır (tahmini_sure_gun'e dönüştürüldü)
+order_delivered_customer_date,Gerçek teslim zamanı,tarih-saat,orders,Hayır (sızıntı; sadece hedef için)
+is_late,HEDEF: teslim günü > tahmini gün ise 1,ikili,orders'tan üretildi,Hedef
+is_late_zaman_damgasi,Karşılaştırma: teslim anı > tahmini tarih 00:00 ise 1,ikili,orders'tan üretildi,Hayır (sadece rapor)
+bolge,"Müşteri eyaletinin bölgesi (Norte, Nordeste, Centro-Oeste, Sudeste, Sul)",kategorik,customer_state'ten eşleme,Hayır (sadece bölge raporu)
+customer_city / seller_city,Müşteri ve satıcı şehri,metin,customers / sellers,Hayır (ayni_sehir için)
+tahmini_sure_gun,Sipariş anından tahmini teslim gününe kadar gün,sayısal,estimated − purchase (gün),Evet
+ay,Sipariş ayı (1–12),kategorik,purchase_timestamp,Evet
+haftanin_gunu,Siparişin haftanın günü (0 = Pazartesi),kategorik,purchase_timestamp,Evet
+saat,Sipariş saati (0–23),sayısal,purchase_timestamp,Evet
+mesafe_km,Satıcı–müşteri arası kuş uçuşu mesafe (km),sayısal,"Haversine, posta kodu ortalama koordinatı",Evet (log)
+ayni_eyalet,Müşteri ve satıcı aynı eyalette mi,ikili,customer_state == seller_state,Evet
+ayni_sehir,Müşteri ve satıcı aynı şehirde mi,ikili,customer_city == seller_city,Evet
+musteri_eyalet,Müşteri eyaleti (27 eyalet),kategorik,customers.customer_state,Evet
+satici_eyalet,Satıcı eyaleti,kategorik,sellers.seller_state,Evet
+urun_sayisi,Siparişteki kalem sayısı,sayısal,order_items sayımı,Evet
+toplam_agirlik_g,Ürün ağırlıkları toplamı (g),sayısal,products.product_weight_g toplamı,Evet (log)
+max_agirlik_g,En ağır ürünün ağırlığı (g),sayısal,products.product_weight_g en büyüğü,Evet (log)
+toplam_hacim_cm3,Ürün hacimleri toplamı (cm³),sayısal,uzunluk × yükseklik × genişlik toplamı,Evet (log)
+kategori,En pahalı ürünün kategorisi (İngilizce),kategorik,products + çeviri tablosu,Evet
+foto_ort,Ürünlerin ortalama fotoğraf sayısı,sayısal,products.product_photos_qty ortalaması,Evet
+toplam_fiyat,Ürün fiyatları toplamı (BRL),sayısal,order_items.price toplamı,Evet (log)
+toplam_kargo,Kargo ücretleri toplamı (BRL),sayısal,order_items.freight_value toplamı,Evet (log)
+kargo_orani,Kargo ücreti / ürün fiyatı,sayısal,toplam_kargo / toplam_fiyat,Evet
+odeme_turu,En yüksek tutarlı ödemenin türü,kategorik,payments.payment_type,Evet
+taksit,En fazla taksit sayısı,sayısal,payments.payment_installments en büyüğü,Evet

@@ -1,0 +1,8 @@
+order_id,order_purchase_timestamp,musteri_eyalet,satici_eyalet,mesafe_km,tahmini_sure_gun,kategori,toplam_kargo,olasilik,durum,gecikme_gun
+6d05d2deb6a51438e65741cc19d715d8,2018-07-03 08:31:02,PR,PR,353.173,29,cool_stuff,14.29,0.052,Yanlış negatif,8
+b9174384bd0bd9634f2de4476da9d1e8,2018-06-08 20:55:24,SP,PR,362.214,37,sports_leisure,18.33,0.073,Yanlış negatif,8
+a4015a55015b0058b93b119716cb188b,2018-06-05 09:58:45,SP,SP,9.834,23,perfumery,9.26,0.078,Yanlış negatif,11
+d6facb241e387bcff2026c6cc25eaf68,2018-08-06 15:08:45,PR,PR,0.0,7,computers_accessories,8.61,0.088,Yanlış negatif,7
+324687cda932c3d68b91cb0fb2ea653e,2018-08-14 12:21:45,RJ,SP,631.602,9,baby,59.45,0.893,Yanlış pozitif,-4
+fe1a4e86595ca403c258c586e8fd99c4,2018-08-17 01:04:15,RJ,SP,595.975,13,bed_bath_table,148.88,0.892,Yanlış pozitif,-4
+dc05a07c0cc70e26e10e274313034ad3,2018-08-01 16:37:54,PE,SP,2047.224,18,office_furniture,129.74,0.853,Yanlış pozitif,-9

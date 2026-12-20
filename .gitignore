@@ -1,0 +1,13 @@
+# Ham ve işlenmiş veri git'e ve teslim zip'ine girmez (lisans ve boyut nedeniyle)
+data/raw/
+data/processed/
+
+# Python ve Jupyter'in kendi ürettiği geçici dosyalar
+__pycache__/
+.ipynb_checkpoints/
+
+# Sanal ortam klasörü
+.venv/
+
+# Teslim zip'i depoya eklenmez
+*.zip
