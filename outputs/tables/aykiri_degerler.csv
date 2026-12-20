@@ -1,0 +1,15 @@
+Özellik,En küçük,Medyan,En büyük,IQR dışı %,İşlem
+toplam_fiyat,0.85,85.0,13440.0,7.81,log(1+x) + ölçekleme
+toplam_kargo,0.0,17.06,1794.96,10.18,log(1+x) + ölçekleme
+toplam_agirlik_g,2.0,740.0,184400.0,14.06,log(1+x) + ölçekleme
+max_agirlik_g,2.0,700.0,40425.0,14.3,log(1+x) + ölçekleme
+toplam_hacim_cm3,168.0,7106.0,1476000.0,9.05,log(1+x) + ölçekleme
+mesafe_km,0.0,435.32,3399.19,7.72,log(1+x) + ölçekleme
+tahmini_sure_gun,2.0,23.0,155.0,2.13,ölçekleme
+saat,0.0,15.0,23.0,0.0,ölçekleme
+urun_sayisi,1.0,1.0,21.0,8.78,ölçekleme
+foto_ort,1.0,2.0,20.0,2.94,ölçekleme
+taksit,0.0,2.0,24.0,6.15,ölçekleme
+kargo_orani,0.0,0.22,21.45,6.65,ölçekleme
+ayni_eyalet,0.0,0.0,1.0,0.0,ölçekleme
+ayni_sehir,0.0,0.0,1.0,5.14,ölçekleme
