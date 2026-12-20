@@ -1,0 +1,5 @@
+,F1,F1,F1,F1,Recall,Recall,Recall,Recall,Precision,Precision,Precision,Precision,Balanced Accuracy,Balanced Accuracy,Balanced Accuracy,Balanced Accuracy,PR-AUC,PR-AUC,PR-AUC,PR-AUC,ROC-AUC,ROC-AUC,ROC-AUC,ROC-AUC
+,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max,mean,std,min,max
+Model,,,,,,,,,,,,,,,,,,,,,,,,
+Ana model (tüm özellikler),0.155,0.095,0.018,0.281,0.322,0.274,0.01,0.673,0.146,0.049,0.085,0.195,0.57,0.055,0.504,0.625,0.138,0.051,0.077,0.203,0.667,0.056,0.601,0.767
+ay olmadan,0.201,0.102,0.103,0.35,0.327,0.176,0.081,0.488,0.165,0.076,0.077,0.273,0.597,0.058,0.52,0.655,0.154,0.078,0.073,0.268,0.679,0.067,0.574,0.761

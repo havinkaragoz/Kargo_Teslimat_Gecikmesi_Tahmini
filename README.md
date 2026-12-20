@@ -41,6 +41,7 @@ Not defterleri `notebooks/` klasöründen, sırayla çalıştırılır:
 | 3 | `03_modelleme.ipynb` | Baseline'lar, 3 model, doğrulamada seçim, tek test, özellik önemi, bölge analizi, hata analizi | `model_karsilastirma.csv`, `models/en_iyi_model.joblib`, `08–10*.png` |
 | 4 | `04_ek_deneyler.ipynb` | Rastgele vs kronolojik bölme, ablasyon, 1D CNN + MLP, soft voting, bootstrap | `ek_*.csv`, `11–12*.png` |
 | 5 | `05_iyilestirme_denemesi.ipynb` | **Test sonrası** deneme: `ay`'sız model, satıcı geçmişi ve platform yoğunluğu özellikleri (seçim doğrulamada; ana sonuç değildir) | `iyilestirme_denemesi.csv`, `13*.png` |
+| 6 | `06_kayan_pencere_ve_bolge_guven.ipynb` | Ana modelin altı ardışık dönemde istikrarı (kayan pencere) ve bölge sonuçlarına bootstrap güven aralıkları | `kayan_pencere*.csv`, `bolge_guven_araliklari.csv`, `14–15*.png` |
 
 **Arayüz (isteğe bağlı, sunum için):** 01 ve 03 çalıştırıldıktan sonra proje klasöründe:
 ```bash
@@ -67,7 +68,7 @@ Kargo_Teslimat_Gecikmesi_Tahmini/
 ├── data/
 │   ├── raw/                 ← indirilen CSV'ler (zip'e konmaz)
 │   └── processed/           ← temiz sipariş tablosu (zip'e konmaz)
-├── notebooks/               ← 01–05 not defterleri
+├── notebooks/               ← 01–06 not defterleri
 ├── src/
 │   ├── ayarlar.py           ← sabitler, sütun listeleri, tarih sınırları
 │   ├── veri.py              ← okuma, filtreleme, hedef
