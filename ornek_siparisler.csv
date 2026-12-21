@@ -1,0 +1,4 @@
+toplam_fiyat,toplam_kargo,toplam_agirlik_g,max_agirlik_g,toplam_hacim_cm3,mesafe_km,tahmini_sure_gun,saat,urun_sayisi,foto_ort,taksit,kargo_orani,ayni_eyalet,ayni_sehir,musteri_eyalet,satici_eyalet,kategori,odeme_turu,ay,haftanin_gunu
+94.9,8.82,650.0,650.0,4560.0,108.9,7,12,1,1.0,6,0.0929,1,0,SP,SP,sports_leisure,credit_card,7,0
+35.9,24.6,250.0,250.0,2378.0,2105.9,33,10,1,2.0,1,0.6852,0,0,PA,MG,computers_accessories,voucher,7,3
+58.99,7.67,200.0,200.0,3960.0,25.1,13,22,1,2.0,1,0.13,1,0,SP,SP,health_beauty,credit_card,7,0

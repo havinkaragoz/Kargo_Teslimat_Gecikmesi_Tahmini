@@ -49,6 +49,34 @@ Not defterleri `notebooks/` klasöründen, sırayla çalıştırılır:
 streamlit run app.py
 ```
 
+## Tahmin (çıkarım) komutu
+
+01 ve 03 çalıştırıldıktan sonra kayıtlı model (`models/en_iyi_model.joblib`) komut satırından kullanılabilir. Eşik doğrulamada seçilmiştir; bu komut hiçbir eğitim veya seçim yapmaz.
+
+```bash
+python tahmin.py --ornek 5                          # test kümesinden rastgele 5 sipariş (seed 42), gerçek sonuçla birlikte
+python tahmin.py --siparis 324687cda932c3d68b91cb0fb2ea653e   # tek bir sipariş
+python tahmin.py --csv ornek_siparisler.csv         # yeni siparişler: 20 özellik sütunlu CSV
+python tahmin.py --csv ornek_siparisler.csv --cikti tahminler.csv
+```
+
+Örnek çıktı (`--ornek 5`):
+
+```
+Model: LogisticRegression · karar eşiği: 0.553 (doğrulamada seçildi)
+
+                        order_id satici_eyalet musteri_eyalet  mesafe_km  tahmini_sure_gun  gec_olasiligi    tahmin    gercek
+7638719ed77aa57687d32db4173ace35            SP             PR      365.0                22          0.266 zamanında zamanında
+bd6c3e07e22039cf9560d3369ea396ee            SP             SP       96.0                 4          0.291 zamanında zamanında
+b4767da9668302c3be3309b51f5600db            BA             SP     1185.0                31          0.201 zamanında zamanında
+40b2dd4813a685a119ff6fd2d213ca88            SP             RJ      602.0                17          0.679       GEÇ zamanında
+abe67a843827a36b5f5c1b9e141b5531            SP             PE     2153.0                23          0.571       GEÇ zamanında
+```
+
+`ornek_siparisler.csv`, yeni bir sipariş dosyasının biçimini gösteren 3 satırlık bir örnektir (sütunlar ve anlamları `outputs/tables/veri_sozlugu.csv` dosyasında).
+
+Veri kaynağı, lisans, sınıflar, sayılar, bölme ve tekrarlı/bozuk kayıtların özeti: `VERI_ENVANTERI.md`.
+
 ## Tekrar üretilebilirlik
 
 - Bütün rastgele işlemlerde `random_state=42` (TensorFlow için `tf.keras.utils.set_random_seed(42)`). CNN/MLP sonuçları farklı donanımlarda (özellikle GPU'da) küçük farklarla değişebilir.
@@ -82,6 +110,9 @@ Kargo_Teslimat_Gecikmesi_Tahmini/
 │   ├── figures/             ← grafikler
 │   └── tables/              ← tablolar (CSV)
 ├── app.py                   ← Streamlit demo arayüzü
+├── tahmin.py                ← komut satırından tahmin (çıkarım)
+├── ornek_siparisler.csv     ← tahmin.py için örnek girdi
+├── VERI_ENVANTERI.md        ← veri envanteri
 ├── requirements.txt
 └── README.md
 ```

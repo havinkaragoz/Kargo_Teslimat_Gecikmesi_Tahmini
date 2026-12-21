@@ -1,0 +1,7 @@
+Model,Zamanında Precision,Zamanında Recall,Zamanında F1,Geç Precision,Geç Recall,Geç F1,Macro-F1
+Dummy (hepsi zamanında),0.963,1.0,0.981,0.0,0.0,0.0,0.491
+Dummy (hepsi geç),0.0,0.0,0.0,0.037,1.0,0.071,0.035
+LogisticRegression,0.967,0.923,0.944,0.076,0.165,0.104,0.524
+RandomForest,0.964,0.993,0.978,0.072,0.015,0.025,0.501
+HistGradientBoosting,0.964,0.985,0.974,0.078,0.033,0.046,0.51
+Kural (farklı eyalet),0.946,0.398,0.56,0.025,0.405,0.047,0.304
